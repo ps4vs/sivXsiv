@@ -2,8 +2,15 @@
 title: Quotes
 tags:
   - seed
-enableToc: false
+enableToc: true
 ---
 
+Lines that stuck.
+
+---
+
+## Work & Focus
+
 > "Having a meaningful and well-defined task beats willpower every time."
-> — *How to Write Smart Notes*, Sönke Ahrens
+>
+> — Sönke Ahrens, *How to Write Smart Notes*
