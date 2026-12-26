@@ -10,3 +10,5 @@ private/
 .replit
 replit.nix
 content/notes/
+*.base
+content/Untitled*.md
